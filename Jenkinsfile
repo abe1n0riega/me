@@ -5,7 +5,7 @@ pipeline {
   agent any
   options { timestamps(); disableConcurrentBuilds() }
   environment {
-    REPO = 'github.com/TU_USUARIO/TU_REPO.git'   // <-- cámbialo
+    REPO = 'github.com/abe1n0riega/me.git'
   }
   stages {
     stage('Build') {
