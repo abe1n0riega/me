@@ -9,6 +9,12 @@ const p = JSON.parse(fs.readFileSync(path.join(root, 'data/profile.json'), 'utf8
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const list = (arr, fn) => (arr || []).map(fn).join('\n');
 
+function sections_projects() {
+  return list(p.projects, pr => `
+    <div class="card"><h3>${pr.url ? `<a href="${esc(pr.url)}" rel="noopener">${esc(pr.name)}</a>` : esc(pr.name)}</h3>
+    <p>${esc(pr.desc)}</p><ul class="chips">${list(pr.tags, t => `<li>${esc(t)}</li>`)}</ul></div>`);
+}
+
 const sections = {
   ABOUT: list(p.about, t => `<p>${esc(t)}</p>`),
   SKILLS: list(p.skills, g => `
@@ -22,12 +28,17 @@ const sections = {
     <div><h3>${esc(e.title)}</h3><p>${esc(e.org)}</p></div></article>`),
   CERTS: list(p.certifications, c => `
     <div class="card cert"><h3>${esc(c.title)}</h3><p>${esc(c.org)}</p></div>`),
-  PROJECTS: list(p.projects, pr => `
-    <div class="card"><h3>${pr.url ? `<a href="${esc(pr.url)}" rel="noopener">${esc(pr.name)}</a>` : esc(pr.name)}</h3>
-    <p>${esc(pr.desc)}</p><ul class="chips">${list(pr.tags, t => `<li>${esc(t)}</li>`)}</ul></div>`),
   LINKEDIN: esc(p.links.linkedin),
-  GITHUB: esc(p.links.github),
-  EMAIL: esc(p.links.email),
+  LOCATION: esc(p.location),
+  PROJECTS_NAV: (p.projects || []).length ? '<a href="#proyectos">Proyectos</a>' : '',
+  PROJECTS_SECTION: (p.projects || []).length ? `<section id="proyectos"><h2 class="title"><b>04</b> Proyectos</h2>
+      <div class="grid">${sections_projects()}</div></section>` : '',
+  CONTACT_BUTTONS: [
+    p.links.email && `<a class="btn primary" href="mailto:${esc(p.links.email)}">${esc(p.links.email)}</a>`,
+    p.links.linkedin && `<a class="btn primary" href="${esc(p.links.linkedin)}" rel="noopener">LinkedIn</a>`,
+    p.links.github && `<a class="btn" href="${esc(p.links.github)}" rel="noopener">GitHub</a>`,
+    p.links.blog && `<a class="btn" href="${esc(p.links.blog)}" rel="noopener">Blog</a>`,
+  ].filter(Boolean).join('\n'),
   NAME: esc(p.name),
   HANDLE: esc(p.handle),
   TITLE: esc(p.title),

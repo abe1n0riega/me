@@ -1,33 +1,47 @@
 {
   "name": "Abel Noriega",
   "handle": "abe1n0riega",
-  "title": "Aspirante a Analista de Ciberseguridad",
-  "tagline": "Aprendo a detectar, analizar y responder a amenazas. Me interesa el blue team, el SOC y la seguridad defensiva.",
+  "title": "Técnico de Soporte TI · Ingeniero en Sistemas · Aspirante a Analista SOC",
+  "tagline": "Ingeniero en Sistemas Computacionales en transición hacia la ciberseguridad. Me enfoco en seguridad de la información, redes y soporte técnico.",
+  "location": "Ciudad de México, México",
   "lang": "es",
   "about": [
-    "EDITA ESTE TEXTO: cuéntame quién eres, tu formación y por qué te apasiona la ciberseguridad.",
-    "Segundo párrafo opcional: objetivos profesionales, lo que estás estudiando ahora."
+    "Ingeniero en Sistemas Computacionales con experiencia en entornos multiculturales y de atención al cliente a bordo de Princess Cruises. Desarrollo mis conocimientos en tecnologías de la información, ciberseguridad, redes y soporte técnico.",
+    "Mi trayectoria combina experiencia operativa, liderazgo, resolución de problemas y servicio al cliente, adquirida en los sectores salud, educación y la industria de cruceros. Me apasiona la tecnología y amplío mis conocimientos con certificaciones y aprendizaje autodidacta.",
+    "Mi meta es dar el paso hacia un puesto de oficial de TI o analista SOC, aportando a la confiabilidad de los sistemas, el soporte a usuarios, la ciberseguridad y las operaciones tecnológicas."
   ],
   "links": {
     "linkedin": "https://www.linkedin.com/in/abe1n0riega",
-    "github": "https://github.com/TU_USUARIO",
-    "email": "tu-correo@ejemplo.com"
+    "github": "https://github.com/abe1n0riega",
+    "blog": "https://abe1n0riega.medium.com",
+    "email": ""
   },
   "skills": [
-    { "group": "Defensa y monitoreo", "items": ["SIEM", "Análisis de logs", "Respuesta a incidentes", "MITRE ATT&CK"] },
-    { "group": "Redes y sistemas", "items": ["TCP/IP", "Wireshark", "Linux", "Windows"] },
-    { "group": "Herramientas", "items": ["Nmap", "Python", "Bash", "Git"] }
+    { "group": "Ciberseguridad", "items": ["Seguridad de la información", "Gestión de la seguridad", "Ciberseguridad"] },
+    { "group": "Tecnología", "items": ["Redes", "Soporte técnico", "HTML", "CSS", "JavaScript"] },
+    { "group": "Idiomas", "items": ["Español (nativo)", "Inglés (profesional)"] }
   ],
   "experience": [
-    { "role": "Tu puesto", "org": "Empresa", "period": "2024 — Actual", "desc": "Describe tus responsabilidades y logros." }
+    { "role": "Buffet Steward", "org": "Princess Cruises", "period": "Feb 2025 — Actual", "desc": "Servicio al cliente en un entorno multicultural a bordo." },
+    { "role": "Rooms Division Attendant", "org": "Princess Cruises", "period": "Nov 2021 — Ene 2025", "desc": "Operaciones de hospedaje y atención a pasajeros a bordo." },
+    { "role": "Coordinador de sucursal", "org": "Centro Radiológico y Análisis Clínicos IMEDI", "period": "Oct 2018 — Nov 2020", "desc": "Coordinación de la sucursal en Ciudad de México." },
+    { "role": "Asistente de radiología y administración", "org": "Diagnóstico por Imagen", "period": "Jul 2011 — Sep 2018", "desc": "Apoyo en radiología y administración, Ciudad de México." },
+    { "role": "Profesor de matemáticas", "org": "Instituto Washington", "period": "Ago 2009 — Jun 2011", "desc": "Docencia de matemáticas, Estado de México." },
+    { "role": "Instructor de matemáticas", "org": "CONAMAT", "period": "Ene 2009 — Jun 2009", "desc": "Instrucción de matemáticas, Ciudad de México." },
+    { "role": "Técnico radiólogo y flebotomista", "org": "CEPAP 2000", "period": "Ene 2006 — Dic 2008", "desc": "Estado de México." },
+    { "role": "Técnico radiólogo y de electrocardiografía", "org": "Laboratorios Anodrac S. A.", "period": "Jun 2004 — Oct 2005", "desc": "Estado de México." },
+    { "role": "Técnico radiólogo", "org": "Clínica San Fernando", "period": "Abr 2000 — May 2004", "desc": "Oaxaca." }
   ],
   "education": [
-    { "title": "Tu carrera o curso", "org": "Institución", "period": "Año — Año" }
+    { "title": "Maestría en Ciencias en Analítica de Negocios", "org": "UTEL Universidad", "period": "Ene 2022 — Ene 2024" },
+    { "title": "Ingeniería en Sistemas Computacionales", "org": "Instituto Consorcio Clavijero (ICC)", "period": "Oct 2013 — Dic 2019" }
   ],
   "certifications": [
-    { "title": "CompTIA Security+ (en progreso)", "org": "CompTIA" }
+    { "title": "Pre Security", "org": "Certificado" },
+    { "title": "Cybersecurity", "org": "Certificado" },
+    { "title": "HTML, CSS y JavaScript para desarrolladores web", "org": "Certificado" },
+    { "title": "English for Business and Entrepreneurship", "org": "Certificado" },
+    { "title": "Habilidades Gerenciales", "org": "Certificado" }
   ],
-  "projects": [
-    { "name": "Home Lab SOC", "desc": "Laboratorio con SIEM para practicar detección de amenazas.", "tags": ["SIEM", "Lab"], "url": "" }
-  ]
+  "projects": []
 }

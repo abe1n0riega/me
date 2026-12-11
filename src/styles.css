@@ -44,3 +44,4 @@ h1{font-size:clamp(2.4rem,7vw,4.5rem);line-height:1.05;margin:.3rem 0;color:#fff
 footer{text-align:center;color:var(--muted);padding:3rem 1rem;font-size:.85rem;border-top:1px solid var(--line);margin-top:4rem}
 @media(max-width:640px){.item{grid-template-columns:1fr;gap:.2rem}.nav{flex-direction:column;gap:.4rem}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}}
+.loc{font:.85rem ui-monospace,Menlo,monospace;color:var(--muted);margin:.5rem 0 0}
