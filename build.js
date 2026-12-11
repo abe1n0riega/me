@@ -30,7 +30,10 @@ const early = (p.experience || []).filter(e => e.early);
 const projects = (p.projects || []).length;
 const l = p.links;
 
+const hash = f => require('crypto').createHash('md5').update(fs.readFileSync(path.join(root, 'src', f))).digest('hex').slice(0, 8);
+
 const sections = {
+  CSS_V: hash('styles.css'), JS_V: hash('main.js'),
   NAME: esc(p.name), INITIALS: esc(p.initials), HANDLE: esc(p.handle), LANG: esc(p.lang),
   TITLE: esc(p.title), SUBTITLE: esc(p.subtitle),
   TAGLINE: esc(p.tagline), LOCATION: esc(p.location), LINKEDIN: esc(l.linkedin),
