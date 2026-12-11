@@ -1,47 +1,211 @@
 {
   "name": "Abel Noriega",
+  "initials": "AN",
   "handle": "abe1n0riega",
-  "title": "Técnico de Soporte TI · Ingeniero en Sistemas · Aspirante a Analista SOC",
-  "tagline": "Ingeniero en Sistemas Computacionales en transición hacia la ciberseguridad. Me enfoco en seguridad de la información, redes y soporte técnico.",
-  "location": "Ciudad de México, México",
-  "lang": "es",
-  "about": [
-    "Ingeniero en Sistemas Computacionales con experiencia en entornos multiculturales y de atención al cliente a bordo de Princess Cruises. Desarrollo mis conocimientos en tecnologías de la información, ciberseguridad, redes y soporte técnico.",
-    "Mi trayectoria combina experiencia operativa, liderazgo, resolución de problemas y servicio al cliente, adquirida en los sectores salud, educación y la industria de cruceros. Me apasiona la tecnología y amplío mis conocimientos con certificaciones y aprendizaje autodidacta.",
-    "Mi meta es dar el paso hacia un puesto de oficial de TI o analista SOC, aportando a la confiabilidad de los sistemas, el soporte a usuarios, la ciberseguridad y las operaciones tecnológicas."
-  ],
+  "lang": "en",
+  "title": "IT Support Specialist & Aspiring SOC Analyst",
+  "subtitle": "Computer Systems Engineer",
+  "tagline": "I'm building my path into cybersecurity, backed by a systems engineering degree and years of customer-facing, multicultural work. My focus: information security, networking and reliable technical support.",
+  "location": "Mexico City, Mexico",
   "links": {
     "linkedin": "https://www.linkedin.com/in/abe1n0riega",
     "github": "https://github.com/abe1n0riega",
     "blog": "https://abe1n0riega.medium.com",
     "email": ""
   },
+  "terminal": [
+    [
+      "whoami",
+      "abel_noriega"
+    ],
+    [
+      "role",
+      "IT Support · Aspiring SOC Analyst"
+    ],
+    [
+      "education",
+      "B.Eng. Computer Systems · M.Sc. Business Analytics"
+    ],
+    [
+      "focus",
+      "infosec, networking, tech support"
+    ],
+    [
+      "languages",
+      "English, Spanish"
+    ],
+    [
+      "goal",
+      "IT Officer / SOC Analyst"
+    ]
+  ],
+  "stats": [
+    {
+      "value": "5+",
+      "label": "Years with Princess Cruises"
+    },
+    {
+      "value": "2",
+      "label": "University degrees"
+    },
+    {
+      "value": "2",
+      "label": "Certifications"
+    },
+    {
+      "value": "2",
+      "label": "Languages"
+    }
+  ],
+  "about": [
+    "I'm a Computer Systems Engineer with experience in multicultural, customer-facing environments aboard Princess Cruises. I'm developing my expertise in information technology, cybersecurity, networking and technical support.",
+    "My background combines operational experience, leadership, problem solving and strong customer service, built across healthcare, education and the cruise industry. I'm passionate about technology and keep growing through professional certifications and self-directed learning.",
+    "My goal is to move into an IT Officer or SOC Analyst role where I can contribute to system reliability, user support, cybersecurity and technology operations."
+  ],
+  "focus": [
+    {
+      "icon": "shield",
+      "title": "Information Security",
+      "desc": "Protecting data and systems through sound security practices and a defensive mindset."
+    },
+    {
+      "icon": "clipboard",
+      "title": "Security Management",
+      "desc": "Applying structure, process and leadership to keep security work organized and effective."
+    },
+    {
+      "icon": "network",
+      "title": "Networking",
+      "desc": "Understanding how systems communicate, the foundation for detecting what looks wrong."
+    },
+    {
+      "icon": "headset",
+      "title": "Technical Support",
+      "desc": "Clear communication and calm problem solving when users and systems need help."
+    }
+  ],
   "skills": [
-    { "group": "Ciberseguridad", "items": ["Seguridad de la información", "Gestión de la seguridad", "Ciberseguridad"] },
-    { "group": "Tecnología", "items": ["Redes", "Soporte técnico", "HTML", "CSS", "JavaScript"] },
-    { "group": "Idiomas", "items": ["Español (nativo)", "Inglés (profesional)"] }
+    {
+      "group": "Cybersecurity",
+      "items": [
+        "Information Security",
+        "Security Management",
+        "Cybersecurity"
+      ]
+    },
+    {
+      "group": "Technology",
+      "items": [
+        "Networking",
+        "Technical Support",
+        "HTML",
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "group": "Languages",
+      "items": [
+        "English (Professional)",
+        "Spanish (Native)"
+      ]
+    }
   ],
   "experience": [
-    { "role": "Buffet Steward", "org": "Princess Cruises", "period": "Feb 2025 — Actual", "desc": "Servicio al cliente en un entorno multicultural a bordo." },
-    { "role": "Rooms Division Attendant", "org": "Princess Cruises", "period": "Nov 2021 — Ene 2025", "desc": "Operaciones de hospedaje y atención a pasajeros a bordo." },
-    { "role": "Coordinador de sucursal", "org": "Centro Radiológico y Análisis Clínicos IMEDI", "period": "Oct 2018 — Nov 2020", "desc": "Coordinación de la sucursal en Ciudad de México." },
-    { "role": "Asistente de radiología y administración", "org": "Diagnóstico por Imagen", "period": "Jul 2011 — Sep 2018", "desc": "Apoyo en radiología y administración, Ciudad de México." },
-    { "role": "Profesor de matemáticas", "org": "Instituto Washington", "period": "Ago 2009 — Jun 2011", "desc": "Docencia de matemáticas, Estado de México." },
-    { "role": "Instructor de matemáticas", "org": "CONAMAT", "period": "Ene 2009 — Jun 2009", "desc": "Instrucción de matemáticas, Ciudad de México." },
-    { "role": "Técnico radiólogo y flebotomista", "org": "CEPAP 2000", "period": "Ene 2006 — Dic 2008", "desc": "Estado de México." },
-    { "role": "Técnico radiólogo y de electrocardiografía", "org": "Laboratorios Anodrac S. A.", "period": "Jun 2004 — Oct 2005", "desc": "Estado de México." },
-    { "role": "Técnico radiólogo", "org": "Clínica San Fernando", "period": "Abr 2000 — May 2004", "desc": "Oaxaca." }
+    {
+      "role": "Buffet Steward",
+      "org": "Princess Cruises",
+      "period": "Feb 2025 – Present",
+      "place": "At sea",
+      "desc": "Customer service in a fast-paced, multicultural environment.",
+      "current": true
+    },
+    {
+      "role": "Rooms Division Attendant",
+      "org": "Princess Cruises",
+      "period": "Nov 2021 – Jan 2025",
+      "place": "At sea",
+      "desc": "Guest accommodation operations and passenger care aboard."
+    },
+    {
+      "role": "Branch Coordinator",
+      "org": "Centro Radiológico y Análisis Clínicos IMEDI",
+      "period": "Oct 2018 – Nov 2020",
+      "place": "Mexico City",
+      "desc": "Coordinated branch operations at a diagnostic center."
+    },
+    {
+      "role": "Radiology & Administration Assistant",
+      "org": "Diagnóstico por Imagen",
+      "period": "Jul 2011 – Sep 2018",
+      "place": "Mexico City",
+      "desc": "Radiology and administrative support.",
+      "early": true
+    },
+    {
+      "role": "Mathematics Teacher",
+      "org": "Instituto Washington",
+      "period": "Aug 2009 – Jun 2011",
+      "place": "State of Mexico",
+      "desc": "Taught mathematics.",
+      "early": true
+    },
+    {
+      "role": "Mathematics Instructor",
+      "org": "CONAMAT",
+      "period": "Jan 2009 – Jun 2009",
+      "place": "Mexico City",
+      "desc": "Mathematics instruction.",
+      "early": true
+    },
+    {
+      "role": "X-Ray Technician, Phlebotomist",
+      "org": "CEPAP 2000",
+      "period": "Jan 2006 – Dec 2008",
+      "place": "State of Mexico",
+      "desc": "",
+      "early": true
+    },
+    {
+      "role": "X-Ray Technician, EKG Technician",
+      "org": "Laboratorios Anodrac S. A.",
+      "period": "Jun 2004 – Oct 2005",
+      "place": "State of Mexico",
+      "desc": "",
+      "early": true
+    },
+    {
+      "role": "X-Ray Technician",
+      "org": "Clínica San Fernando",
+      "period": "Apr 2000 – May 2004",
+      "place": "Oaxaca",
+      "desc": "",
+      "early": true
+    }
   ],
   "education": [
-    { "title": "Maestría en Ciencias en Analítica de Negocios", "org": "UTEL Universidad", "period": "Ene 2022 — Ene 2024" },
-    { "title": "Ingeniería en Sistemas Computacionales", "org": "Instituto Consorcio Clavijero (ICC)", "period": "Oct 2013 — Dic 2019" }
+    {
+      "title": "M.Sc. in Business Analytics",
+      "org": "UTEL Universidad",
+      "period": "Jan 2022 – Jan 2024"
+    },
+    {
+      "title": "B.Eng. in Computer Systems Engineering",
+      "org": "Instituto Consorcio Clavijero (ICC)",
+      "period": "Oct 2013 – Dec 2019"
+    }
   ],
   "certifications": [
-    { "title": "Pre Security", "org": "Certificado" },
-    { "title": "Cybersecurity", "org": "Certificado" },
-    { "title": "HTML, CSS y JavaScript para desarrolladores web", "org": "Certificado" },
-    { "title": "English for Business and Entrepreneurship", "org": "Certificado" },
-    { "title": "Habilidades Gerenciales", "org": "Certificado" }
+    {
+      "title": "Security, Identity and Compliance Fundamentals",
+      "issuer": "Microsoft México · Red por la Ciberseguridad",
+      "meta": "Dec 2026 · 44 hours · Online"
+    },
+    {
+      "title": "Cybersecurity for Business Professionals",
+      "issuer": "Microsoft México · Red por la Ciberseguridad",
+      "meta": "Sep 2026 · 10 hours · Online"
+    }
   ],
   "projects": []
 }
