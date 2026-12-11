@@ -1,0 +1,9 @@
+{
+  "name": "sitio-abel-noriega",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node build.js",
+    "serve": "node build.js && python3 -m http.server 8000 -d dist"
+  }
+}

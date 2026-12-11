@@ -1,0 +1,33 @@
+{
+  "name": "Abel Noriega",
+  "handle": "abe1n0riega",
+  "title": "Aspirante a Analista de Ciberseguridad",
+  "tagline": "Aprendo a detectar, analizar y responder a amenazas. Me interesa el blue team, el SOC y la seguridad defensiva.",
+  "lang": "es",
+  "about": [
+    "EDITA ESTE TEXTO: cuéntame quién eres, tu formación y por qué te apasiona la ciberseguridad.",
+    "Segundo párrafo opcional: objetivos profesionales, lo que estás estudiando ahora."
+  ],
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/abe1n0riega",
+    "github": "https://github.com/TU_USUARIO",
+    "email": "tu-correo@ejemplo.com"
+  },
+  "skills": [
+    { "group": "Defensa y monitoreo", "items": ["SIEM", "Análisis de logs", "Respuesta a incidentes", "MITRE ATT&CK"] },
+    { "group": "Redes y sistemas", "items": ["TCP/IP", "Wireshark", "Linux", "Windows"] },
+    { "group": "Herramientas", "items": ["Nmap", "Python", "Bash", "Git"] }
+  ],
+  "experience": [
+    { "role": "Tu puesto", "org": "Empresa", "period": "2024 — Actual", "desc": "Describe tus responsabilidades y logros." }
+  ],
+  "education": [
+    { "title": "Tu carrera o curso", "org": "Institución", "period": "Año — Año" }
+  ],
+  "certifications": [
+    { "title": "CompTIA Security+ (en progreso)", "org": "CompTIA" }
+  ],
+  "projects": [
+    { "name": "Home Lab SOC", "desc": "Laboratorio con SIEM para practicar detección de amenazas.", "tags": ["SIEM", "Lab"], "url": "" }
+  ]
+}

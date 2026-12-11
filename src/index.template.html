@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="{{LANG}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{NAME}} · {{TITLE}}</title>
+  <meta name="description" content="{{TAGLINE}}">
+  <meta name="theme-color" content="#0a1628">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#inicio">&gt;_ {{HANDLE}}</a>
+    <nav>
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <p class="prompt">$ whoami</p>
+      <h1>{{NAME}}</h1>
+      <h2>{{TITLE}}<span class="cursor" aria-hidden="true">_</span></h2>
+      <p class="lead">{{TAGLINE}}</p>
+      <div class="cta">
+        <a class="btn primary" href="{{LINKEDIN}}" rel="noopener">LinkedIn</a>
+        <a class="btn" href="#contacto">Contacto</a>
+      </div>
+    </section>
+
+    <section id="sobre-mi"><h2 class="title"><b>01</b> Sobre mí</h2>{{ABOUT}}</section>
+
+    <section id="habilidades"><h2 class="title"><b>02</b> Habilidades</h2>
+      <div class="grid">{{SKILLS}}</div></section>
+
+    <section id="experiencia"><h2 class="title"><b>03</b> Experiencia y formación</h2>
+      <div class="timeline">{{EXPERIENCE}}</div>
+      <h3 class="sub">Formación</h3>
+      <div class="timeline">{{EDUCATION}}</div>
+      <h3 class="sub">Certificaciones</h3>
+      <div class="grid">{{CERTS}}</div></section>
+
+    <section id="proyectos"><h2 class="title"><b>04</b> Proyectos</h2>
+      <div class="grid">{{PROJECTS}}</div></section>
+
+    <section id="contacto"><h2 class="title"><b>05</b> Contacto</h2>
+      <p>¿Hablamos? Estoy abierto a oportunidades y a conectar con la comunidad.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:{{EMAIL}}">{{EMAIL}}</a>
+        <a class="btn" href="{{LINKEDIN}}" rel="noopener">LinkedIn</a>
+        <a class="btn" href="{{GITHUB}}" rel="noopener">GitHub</a>
+      </div></section>
+  </main>
+
+  <footer>© {{YEAR}} {{NAME}}</footer>
+  <script src="main.js"></script>
+</body>
+</html>
