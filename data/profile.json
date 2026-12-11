@@ -5,7 +5,7 @@
   "lang": "en",
   "title": "IT Support Specialist & Aspiring SOC Analyst",
   "subtitle": "Computer Systems Engineer",
-  "tagline": "I'm building my path into cybersecurity, backed by a systems engineering degree and years of customer-facing, multicultural work. My focus: information security, networking and reliable technical support.",
+  "tagline": "Computer systems engineer with a master's in business analytics, now focused on cybersecurity. I bring information security fundamentals, networking and five years of multicultural, customer-facing work.",
   "location": "Mexico City, Mexico",
   "links": {
     "linkedin": "https://www.linkedin.com/in/abe1n0riega",
@@ -19,42 +19,42 @@
       "abel_noriega"
     ],
     [
-      "role",
-      "IT Support · Aspiring SOC Analyst"
+      "based",
+      "Mexico City"
+    ],
+    [
+      "completed",
+      "Security, Identity & Compliance (44 h)"
+    ],
+    [
+      "completed",
+      "Cybersecurity for Business Pros (10 h)"
     ],
     [
       "education",
-      "B.Eng. Computer Systems · M.Sc. Business Analytics"
+      "B.Eng. Computer Systems · M.Sc. Analytics"
     ],
     [
-      "focus",
-      "infosec, networking, tech support"
-    ],
-    [
-      "languages",
-      "English, Spanish"
-    ],
-    [
-      "goal",
-      "IT Officer / SOC Analyst"
+      "next",
+      "SOC analyst / IT officer"
     ]
   ],
   "stats": [
     {
-      "value": "5+",
-      "label": "Years with Princess Cruises"
+      "value": "B.Eng. + M.Sc.",
+      "label": "Systems engineering and business analytics"
     },
     {
-      "value": "2",
-      "label": "University degrees"
+      "value": "54 h",
+      "label": "Microsoft security training, 2026"
     },
     {
-      "value": "2",
-      "label": "Certifications"
+      "value": "5+ yrs",
+      "label": "Multicultural, customer-facing work"
     },
     {
-      "value": "2",
-      "label": "Languages"
+      "value": "EN / ES",
+      "label": "Professional English, native Spanish"
     }
   ],
   "about": [
@@ -62,52 +62,30 @@
     "My background combines operational experience, leadership, problem solving and strong customer service, built across healthcare, education and the cruise industry. I'm passionate about technology and keep growing through professional certifications and self-directed learning.",
     "My goal is to move into an IT Officer or SOC Analyst role where I can contribute to system reliability, user support, cybersecurity and technology operations."
   ],
-  "focus": [
-    {
-      "icon": "shield",
-      "title": "Information Security",
-      "desc": "Protecting data and systems through sound security practices and a defensive mindset."
-    },
-    {
-      "icon": "clipboard",
-      "title": "Security Management",
-      "desc": "Applying structure, process and leadership to keep security work organized and effective."
-    },
-    {
-      "icon": "network",
-      "title": "Networking",
-      "desc": "Understanding how systems communicate, the foundation for detecting what looks wrong."
-    },
-    {
-      "icon": "headset",
-      "title": "Technical Support",
-      "desc": "Clear communication and calm problem solving when users and systems need help."
-    }
-  ],
   "skills": [
     {
-      "group": "Cybersecurity",
+      "group": "Security",
       "items": [
-        "Information Security",
-        "Security Management",
+        "Information security",
+        "Security management",
+        "Identity & compliance fundamentals",
         "Cybersecurity"
       ]
     },
     {
-      "group": "Technology",
+      "group": "Systems & networking",
       "items": [
+        "Computer systems",
         "Networking",
-        "Technical Support",
-        "HTML",
-        "CSS",
-        "JavaScript"
+        "Technical support"
       ]
     },
     {
-      "group": "Languages",
+      "group": "Web basics",
       "items": [
-        "English (Professional)",
-        "Spanish (Native)"
+        "HTML",
+        "CSS",
+        "JavaScript"
       ]
     }
   ],
@@ -207,5 +185,24 @@
       "meta": "Sep 2026 · 10 hours · Online"
     }
   ],
-  "projects": []
+  "projects": [],
+  "siteUrl": "https://abe1n0riega.github.io/me/",
+  "bring": [
+    {
+      "title": "Security foundations",
+      "desc": "Microsoft security, identity and compliance training (2026), plus Pre Security and Cybersecurity certificates."
+    },
+    {
+      "title": "Systems background",
+      "desc": "B.Eng. in Computer Systems Engineering and an M.Sc. in Business Analytics."
+    },
+    {
+      "title": "Support mindset",
+      "desc": "More than five years of multicultural, customer-facing work on board."
+    },
+    {
+      "title": "Bilingual",
+      "desc": "Professional English and native Spanish."
+    }
+  ]
 }

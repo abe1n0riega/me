@@ -9,8 +9,12 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="{{NAME}} · {{TITLE}}">
   <meta property="og:description" content="{{TAGLINE}}">
+  <meta property="og:url" content="{{SITE_URL}}">
+  <meta property="og:image" content="{{SITE_URL}}assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a1628'/%3E%3Cpath d='M16 5l9 4v6c0 6-4 10-9 12-5-2-9-6-9-12V9z' fill='none' stroke='%235fb4ff' stroke-width='2'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css?v={{CSS_V}}">
+  <link rel="stylesheet" href="print.css?v={{PRINT_V}}" media="print">
   <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -19,7 +23,6 @@
     <a class="brand" href="#top"><span class="mark">{{INITIALS}}</span>{{NAME}}</a>
     <nav aria-label="Main">
       <a href="#about">About</a>
-      <a href="#focus">Focus</a>
       <a href="#skills">Skills</a>
       <a href="#education">Education</a>
       <a href="#certificates">Certificates</a>
@@ -36,11 +39,11 @@
         <p class="lead">{{TAGLINE}}</p>
         <div class="cta">
           <a class="btn primary" href="#contact">Get in touch</a>
-          <a class="btn" href="{{LINKEDIN}}" rel="noopener">View LinkedIn</a>
+          <a class="btn" href="{{BLOG}}" rel="noopener">Read my blog</a>
         </div>
         <p class="loc"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> {{LOCATION}}</p>
       </div>
-      <div class="term" aria-label="Profile summary">
+      <div class="term" role="group" aria-label="Profile summary">
         <div class="term-bar"><i></i><i></i><i></i><span>~/{{HANDLE}}</span></div>
         <div class="term-body">{{TERMINAL}}<div class="line"><span class="k">&gt;</span><span class="cursor" aria-hidden="true"></span></div></div>
       </div>
@@ -48,24 +51,27 @@
 
     <div class="stats">{{STATS}}</div>
 
-    <section id="about"><h2 class="title"><b>01</b> About me</h2><div class="prose">{{ABOUT}}</div></section>
+    <section id="about"><h2 class="title">About me</h2>
+      <div class="about">
+        <div class="prose">{{ABOUT}}</div>
+        <aside aria-labelledby="bring-h"><h3 id="bring-h" class="sub">What I bring</h3><ul class="bring">{{BRING}}</ul></aside>
+      </div>
+    </section>
 
-    <section id="focus"><h2 class="title"><b>02</b> Focus areas</h2><div class="grid four">{{FOCUS}}</div></section>
+    <section id="skills"><h2 class="title">Skills</h2><div class="grid">{{SKILLS}}</div></section>
 
-    <section id="skills"><h2 class="title"><b>03</b> Skills</h2><div class="grid">{{SKILLS}}</div></section>
-
-    <section id="education"><h2 class="title"><b>04</b> Education</h2>
+    <section id="education"><h2 class="title">Education</h2>
       <div class="grid">{{EDUCATION}}</div>
-      </section>
+    </section>
 
-    <section id="certificates"><h2 class="title"><b>05</b> Certificates &amp; diplomas</h2>
+    <section id="certificates"><h2 class="title">Certificates</h2>
       <div class="certs">{{CERTS}}</div>
     </section>
 
     {{PROJECTS_SECTION}}
 
-    <section id="contact" class="contact"><h2 class="title"><b>06</b> Contact</h2>
-      <p>I'm always glad to connect with people in IT and cybersecurity. Reach out on any of these channels.</p>
+    <section id="contact" class="contact"><h2 class="title">Contact</h2>
+      <p class="close">Open to SOC analyst and IT support opportunities. The fastest way to reach me is a message on LinkedIn.</p>
       <div class="cta">{{CONTACT_BUTTONS}}</div>
     </section>
   </main>
