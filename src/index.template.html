@@ -1,82 +1,81 @@
-<!DOCTYPE html>
-<html lang="{{LANG}}">
+<!doctype html>
+<html lang="{{lang}}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{NAME}} · {{TITLE}}</title>
-  <meta name="description" content="{{TAGLINE}}">
-  <meta name="theme-color" content="#050d1a">
+  <title>{{name}} · {{title}}</title>
+  <meta name="description" content="{{intro}}">
+  <meta name="theme-color" content="#060e1b">
+  <link rel="canonical" href="{{url}}">
+  <link rel="alternate" hreflang="en" href="{{site}}">
+  <link rel="alternate" hreflang="es" href="{{site}}es.html">
+  <link rel="alternate" hreflang="x-default" href="{{site}}">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="{{NAME}} · {{TITLE}}">
-  <meta property="og:description" content="{{TAGLINE}}">
-  <meta property="og:url" content="{{SITE_URL}}">
-  <meta property="og:image" content="{{SITE_URL}}assets/og.png">
+  <meta property="og:title" content="{{name}} · {{title}}">
+  <meta property="og:description" content="{{intro}}">
+  <meta property="og:url" content="{{url}}">
+  <meta property="og:image" content="{{site}}assets/og.png">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a1628'/%3E%3Cpath d='M16 5l9 4v6c0 6-4 10-9 12-5-2-9-6-9-12V9z' fill='none' stroke='%235fb4ff' stroke-width='2'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="styles.css?v={{CSS_V}}">
-  <link rel="stylesheet" href="print.css?v={{PRINT_V}}" media="print">
-  <script>document.documentElement.classList.add('js')</script>
+  <link rel="icon" href="assets/terminal.svg">
+  <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v={{css}}">
+  <link rel="stylesheet" href="print.css?v={{printcss}}" media="print">
+  <script src="main.js?v={{js}}" defer></script>
 </head>
-<body>
-  <a class="skip" href="#main">Skip to content</a>
-  <header class="nav">
-    <a class="brand" href="#top"><span class="mark">{{INITIALS}}</span>{{NAME}}</a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#education">Education</a>
-      <a href="#certificates">Certificates</a>
-      {{PROJECTS_NAV}}
-      <a class="nav-cta" href="#contact">Contact</a>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section id="top" class="hero">
-      <div class="hero-text">
-        <h1>{{NAME}}</h1>
-        <h2>{{TITLE}}</h2>
-        <p class="lead">{{TAGLINE}}</p>
-        <div class="cta">
-          <a class="btn primary" href="#contact">Get in touch</a>
-          <a class="btn" href="{{BLOG}}" rel="noopener">Read my blog</a>
+<body id="top">
+  <a class="skip" href="#main">{{skip}}</a>
+  <header><div class="wrap bar">
+    <a class="brand" href="#top"><img width="36" height="36" alt="" src="assets/terminal.svg">{{name}}</a>
+    <nav id="nav" aria-label="{{menu}}">{{nav}}</nav>
+    <div class="tools">
+      <div class="langs" role="group" aria-label="{{language}}">{{switch}}</div>
+      <button type="button" class="menu" aria-controls="nav" aria-expanded="false" aria-label="{{menu}}" hidden>{{menuIcon}}</button>
+    </div>
+  </div></header>
+  <main class="wrap" id="main">
+    <section class="hero" id="about" aria-labelledby="name">
+      <div>
+        <div class="status">{{available}}</div>
+        <h1 id="name">{{name}}<span>.</span></h1>
+        <p class="title">{{title}}</p>
+        <p class="intro">{{intro}}</p>
+        <div class="actions">
+          <a class="btn primary" href="#projects">{{folder}}{{view}}</a>
+          <a class="btn" href="{{linkedin}}">{{inIcon}}LinkedIn</a>
         </div>
-        <p class="loc"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> {{LOCATION}}</p>
+        <div class="meta"><span>{{pin}}{{location}}</span><span>{{globe}}{{languages}}</span></div>
+        <div class="printonly">{{linkedin}} · {{github}}</div>
       </div>
-      <div class="term" role="group" aria-label="Profile summary">
-        <div class="term-bar"><i></i><i></i><i></i><span>~/{{HANDLE}}</span></div>
-        <div class="term-body">{{TERMINAL}}<div class="line"><span class="k">&gt;</span><span class="cursor" aria-hidden="true"></span></div></div>
+      <img class="art" src="assets/laptop-soc.webp" fetchpriority="high" alt="" width="1402" height="1122">
+    </section>
+    <section class="block" id="projects">
+      <div class="row"><h2>{{work}}</h2><a class="social" href="{{github}}">{{gitIcon}}{{all}}</a></div>
+      <div class="projects">{{projects}}</div>
+    </section>
+    <section class="block" id="skills">
+      <div class="row"><h2>{{skills}}</h2></div>
+      <div class="columns">
+        <div class="bio"><h3>{{about}}</h3><p>{{bio}}</p><p>{{past}}</p>
+          <p class="focus">{{cloud}}<span>{{focus}} · <b>{{study}}</b></span></p>
+        </div>
+        <div class="areas">{{areas}}</div>
       </div>
     </section>
-
-    <div class="stats">{{STATS}}</div>
-
-    <section id="about"><h2 class="title">About me</h2>
-      <div class="about">
-        <div class="prose">{{ABOUT}}</div>
-        <aside aria-labelledby="bring-h"><h3 id="bring-h" class="sub">What I bring</h3><ul class="bring">{{BRING}}</ul></aside>
+    <section class="block" id="education">
+      <div class="row"><h2>{{education}}</h2></div>
+      <div class="columns">
+        <div><h3 class="sub">{{cap}}{{degrees}}</h3>{{schools}}</div>
+        <div id="certificates"><h3 class="sub">{{medal}}{{courses}}</h3>{{training}}</div>
       </div>
     </section>
-
-    <section id="skills"><h2 class="title">Skills</h2><div class="grid">{{SKILLS}}</div></section>
-
-    <section id="education"><h2 class="title">Education</h2>
-      <div class="grid">{{EDUCATION}}</div>
-    </section>
-
-    <section id="certificates"><h2 class="title">Certificates</h2>
-      <div class="certs">{{CERTS}}</div>
-    </section>
-
-    {{PROJECTS_SECTION}}
-
-    <section id="contact" class="contact"><h2 class="title">Contact</h2>
-      <p class="close">Open to SOC analyst and IT support opportunities. The fastest way to reach me is a message on LinkedIn.</p>
-      <div class="cta">{{CONTACT_BUTTONS}}</div>
+    <section class="block contact" id="contact">
+      <div><h2>{{contact}}</h2><p>{{msg}}</p></div>
+      <div class="contact-links">
+        <a class="btn primary" href="{{linkedin}}">{{inIcon}}{{connect}}</a>
+        <div><a class="social" href="{{github}}">{{gitIcon}}GitHub</a><a class="social" href="{{blogURL}}">{{book}}{{blog}}</a></div>
+      </div>
     </section>
   </main>
-
-  <footer>© {{YEAR}} {{NAME}} · {{LOCATION}}</footer>
-  <script src="main.js?v={{JS_V}}"></script>
+  <footer class="wrap"><span>© {{year}} {{name}}</span><button class="social" id="print" hidden>{{printer}}{{print}}</button><a href="#top">{{back}}</a></footer>
 </body>
 </html>

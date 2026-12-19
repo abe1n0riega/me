@@ -1,3 +1,19 @@
-html,body{-webkit-print-color-adjust:exact;print-color-adjust:exact}
-.js .reveal{opacity:1;transform:none}
-.nav,.skip{display:none}
+@page{margin:13mm}
+:root{color-scheme:light;--white:#101827;--copy:#1a2331;--soft:#212a3b;--mint:#005b60;--line:#bbb;--bg:white}
+body{font:10pt/1.3 Arial,sans-serif}
+header,.art,.actions,.social,footer,.skip,svg,.action,.case,.contact,.status,.hero::before,.project::before,h2::before{display:none!important}
+.printonly{display:block!important;margin-top:4pt}
+.wrap{width:100%}
+.hero{display:block;padding:0 0 9pt}
+h1{font-size:24pt;margin:0}
+h2,.title{font-size:14pt}
+h3,.sub,.areas h3,h4{font-size:11pt}
+p,.intro,.record p,.bio p,.project>p,.meta,small{max-width:none;font-size:10pt;margin:3pt 0 0}
+.block{padding:10pt 0}
+.row,.category,.sub{margin-bottom:5pt}
+.projects{display:block}
+.project{background:none;border:0;padding:0;min-height:0;margin-top:7pt}
+.project,.record,.areas>div{break-inside:avoid}
+.category{color:#005b60;font-size:9pt}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:14pt}
+.record,.record+.record,.areas>div+div{margin-top:6pt;padding:0;border:none}

@@ -2,93 +2,13 @@
   "name": "Abel Noriega",
   "initials": "AN",
   "handle": "abe1n0riega",
-  "lang": "en",
-  "title": "IT Support Specialist & Aspiring SOC Analyst",
-  "subtitle": "Computer Systems Engineer",
-  "tagline": "Computer systems engineer with a master's in business analytics, now focused on cybersecurity. I bring information security fundamentals, networking and five years of multicultural, customer-facing work.",
-  "location": "Mexico City, Mexico",
   "links": {
     "linkedin": "https://www.linkedin.com/in/abe1n0riega",
     "github": "https://github.com/abe1n0riega",
     "blog": "https://abe1n0riega.medium.com",
-    "email": ""
+    "email": "",
+    "repo": "https://github.com/abe1n0riega/me"
   },
-  "terminal": [
-    [
-      "whoami",
-      "Abel Noriega"
-    ],
-    [
-      "based",
-      "Mexico City"
-    ],
-    [
-      "completed",
-      "Security, Identity & Compliance (44 h)"
-    ],
-    [
-      "completed",
-      "Cybersecurity for Business Pros (10 h)"
-    ],
-    [
-      "education",
-      "B.Eng. Computer Systems · M.Sc. Analytics"
-    ],
-    [
-      "next",
-      "SOC analyst / IT officer"
-    ]
-  ],
-  "stats": [
-    {
-      "value": "B.Eng. + M.Sc.",
-      "label": "Systems engineering and business analytics"
-    },
-    {
-      "value": "54 h",
-      "label": "Microsoft security training, 2026"
-    },
-    {
-      "value": "5+ yrs",
-      "label": "Multicultural, customer-facing work"
-    },
-    {
-      "value": "EN / ES",
-      "label": "Professional English, native Spanish"
-    }
-  ],
-  "about": [
-    "I'm a Computer Systems Engineer with experience in multicultural, customer-facing environments aboard Princess Cruises. I'm developing my expertise in information technology, cybersecurity, networking and technical support.",
-    "My background combines operational experience, leadership, problem solving and strong customer service, built across healthcare, education and the cruise industry. I'm passionate about technology and keep growing through professional certifications and self-directed learning.",
-    "My goal is to move into an IT Officer or SOC Analyst role where I can contribute to system reliability, user support, cybersecurity and technology operations."
-  ],
-  "skills": [
-    {
-      "group": "Security",
-      "items": [
-        "Information security",
-        "Security management",
-        "Identity & compliance fundamentals",
-        "Cybersecurity"
-      ]
-    },
-    {
-      "group": "Systems & networking",
-      "items": [
-        "Computer systems",
-        "Networking",
-        "Technical support"
-      ]
-    },
-    {
-      "group": "Web basics",
-      "items": [
-        "HTML",
-        "CSS",
-        "JavaScript"
-      ]
-    }
-  ],
   "experience": [
     {
       "role": "Buffet Steward",
@@ -165,44 +85,261 @@
     {
       "title": "M.Sc. in Business Analytics",
       "org": "UTEL Universidad",
-      "period": "Jan 2022 – Jan 2024"
+      "period": "Jan 2022 – Jan 2024",
+      "es": "Maestría en Ciencia de Datos para Negocios"
     },
     {
       "title": "B.Eng. in Computer Systems Engineering",
       "org": "Instituto Consorcio Clavijero (ICC)",
-      "period": "Oct 2013 – Dec 2019"
+      "period": "Oct 2013 – Dec 2019",
+      "es": "Ingeniería en Sistemas Computacionales"
     }
   ],
   "certifications": [
     {
       "title": "Security, Identity and Compliance Fundamentals",
       "issuer": "Microsoft México · Red por la Ciberseguridad",
-      "meta": "Dec 2026 · 44 hours · Online"
+      "meta": "Dec 2026 · 44 hours · Online",
+      "es": "Dic 2026 · 44 horas · En línea"
     },
     {
       "title": "Cybersecurity for Business Professionals",
       "issuer": "Microsoft México · Red por la Ciberseguridad",
-      "meta": "Sep 2026 · 10 hours · Online"
+      "meta": "Sep 2026 · 10 hours · Online",
+      "es": "Sep 2026 · 10 horas · En línea"
+    },
+    {
+      "title": "Cyber Security 101",
+      "issuer": "TryHackMe",
+      "meta": "In progress",
+      "es": "En curso"
+    },
+    {
+      "title": "Pre Security",
+      "issuer": "TryHackMe",
+      "meta": "Completed",
+      "es": "Completada"
     }
   ],
-  "projects": [],
   "siteUrl": "https://abe1n0riega.github.io/me/",
-  "bring": [
-    {
-      "title": "Security foundations",
-      "desc": "Microsoft security, identity and compliance training (2026), plus Pre Security and Cybersecurity certificates."
-    },
-    {
-      "title": "Systems background",
-      "desc": "B.Eng. in Computer Systems Engineering and an M.Sc. in Business Analytics."
-    },
-    {
-      "title": "Support mindset",
-      "desc": "More than five years of multicultural, customer-facing work on board."
-    },
-    {
-      "title": "Bilingual",
-      "desc": "Professional English and native Spanish."
-    }
-  ]
+  "en": {
+    "nav": [
+      "Overview",
+      "Projects",
+      "Skills",
+      "Education",
+      "Contact"
+    ],
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "lang": "Language",
+    "available": "Open to work",
+    "title": "IT Support & Cybersecurity",
+    "intro": "I’m a computer systems engineer training for a junior SOC analyst role. I’m particularly interested in detecting threats and securing cloud environments on AWS.",
+    "location": "Mexico",
+    "languages": "English & Spanish",
+    "view": "View projects",
+    "connect": "Connect on LinkedIn",
+    "work": "Featured projects",
+    "all": "GitHub profile",
+    "projects": [
+      {
+        "icon": "shield",
+        "type": "SOC simulation",
+        "name": "Sign-in investigation",
+        "desc": "Review a short sequence of sign-ins and decide which event needs a closer look.",
+        "action": "Try the exercise",
+        "lead": "Three events for the same account. All times are UTC. The records are fictional.",
+        "question": "Which event would you investigate first?",
+        "events": [
+          [
+            "08:42",
+            "Failed sign-in from a known laptop in Mexico City.",
+            "A single failure can be a typo. Check the next event before treating it as suspicious."
+          ],
+          [
+            "08:43",
+            "Successful sign-in from the same laptop in Mexico City.",
+            "A retry on the usual device fits a common sign-in pattern. Compare it with the location and device in the last record."
+          ],
+          [
+            "08:46",
+            "Successful sign-in from a new device in Madrid.",
+            "That’s the priority. Two distant locations in three minutes and a new device warrant review. A VPN can affect location. Check the network and MFA records, then verify the activity with the user through a trusted channel."
+          ]
+        ]
+      },
+      {
+        "icon": "boxes",
+        "type": "Home lab",
+        "name": "n8n with Docker",
+        "desc": "A checklist for verifying a local automation service on a Mac with Apple silicon.",
+        "action": "Read lab notes",
+        "lead": "I used Docker Desktop and Docker Compose to run n8n locally on macOS. This checklist separates container status from application readiness.",
+        "notes": [
+          [
+            "Container status",
+            "From the Compose project folder, I check whether the n8n service is running. A running container can still be initializing.",
+            "docker compose ps"
+          ],
+          [
+            "Startup logs",
+            "I look for the end of database migrations and the port reported by n8n. I let migrations finish before restarting the service.",
+            "docker compose logs -f n8n"
+          ],
+          [
+            "Browser check",
+            "With port 5678 mapped to the Mac, I open the local editor. If it fails to load, I compare the published port with the application logs.",
+            "http://localhost:5678"
+          ]
+        ]
+      },
+      {
+        "icon": "code",
+        "type": "Web development",
+        "name": "Portfolio on GitHub Pages",
+        "desc": "A Node.js build turns profile data into static pages. GitHub Actions handles deployment.",
+        "action": "View repository",
+        "link": "repo"
+      }
+    ],
+    "skills": "Skills & experience",
+    "about": "From guest service to IT",
+    "bio": "At Princess Cruises, I helped guests from different countries with everyday requests. I learned to ask clear questions, explain the next step and follow up. I bring that same approach to technical support.",
+    "past": "Before working at sea, I coordinated a diagnostic center branch and taught mathematics. Both roles taught me how to explain complex information in plain language.",
+    "areas": [
+      [
+        "Support & systems",
+        "macOS, Linux, virtual machines, Docker Compose and troubleshooting with logs."
+      ],
+      [
+        "Security & networking",
+        "Networking fundamentals, identity and access management basics, and sign-in analysis."
+      ],
+      [
+        "Web & automation",
+        "HTML, CSS, JavaScript, GitHub Actions and local workflows with n8n."
+      ]
+    ],
+    "focus": "Learning focus",
+    "study": "Cloud security on AWS",
+    "education": "Education & training",
+    "degrees": "Degrees",
+    "courses": "Certificates & training",
+    "contact": "Get in touch",
+    "msg": "Hiring for an IT support or junior SOC role? Send me a message on LinkedIn. I’m happy to talk in English or Spanish.",
+    "blog": "Read my blog",
+    "print": "Print or save as PDF",
+    "back": "Back to top"
+  },
+  "es": {
+    "nav": [
+      "Inicio",
+      "Proyectos",
+      "Habilidades",
+      "Formación",
+      "Contacto"
+    ],
+    "skip": "Ir al contenido",
+    "menu": "Menú",
+    "lang": "Idioma",
+    "available": "Disponible para trabajar",
+    "title": "Soporte de TI y ciberseguridad",
+    "intro": "Soy ingeniero en sistemas computacionales y me preparo para trabajar como analista SOC junior. Me interesa detectar amenazas y proteger entornos en la nube con AWS.",
+    "location": "México",
+    "languages": "Inglés y español",
+    "view": "Ver proyectos",
+    "connect": "Contactar por LinkedIn",
+    "work": "Proyectos destacados",
+    "all": "Perfil de GitHub",
+    "projects": [
+      {
+        "icon": "shield",
+        "type": "Simulación de SOC",
+        "name": "Análisis de accesos",
+        "desc": "Revisa una secuencia de inicios de sesión y decide qué evento requiere más atención.",
+        "action": "Resolver el ejercicio",
+        "lead": "Tres eventos de una misma cuenta, con horarios en UTC. Los registros son ficticios.",
+        "question": "¿Qué evento investigarías primero?",
+        "events": [
+          [
+            "08:42",
+            "Intento fallido desde una laptop conocida en Ciudad de México.",
+            "Un error al escribir la contraseña podría explicarlo. Revisa el siguiente evento antes de considerarlo sospechoso."
+          ],
+          [
+            "08:43",
+            "Acceso exitoso desde la misma laptop en Ciudad de México.",
+            "Un segundo intento desde el equipo habitual es común. Compara la ubicación y el equipo con los del último registro."
+          ],
+          [
+            "08:46",
+            "Acceso exitoso desde un equipo nuevo en Madrid.",
+            "Es la prioridad. Dos ubicaciones distantes en tres minutos y un equipo nuevo ameritan una revisión. Una VPN puede alterar la ubicación. Revisa la red y los registros de autenticación multifactor. Después, confirma la actividad con el usuario por un canal de confianza."
+          ]
+        ]
+      },
+      {
+        "icon": "boxes",
+        "type": "Laboratorio personal",
+        "name": "n8n con Docker",
+        "desc": "Cómo verificar el inicio de un servicio de automatización local en una Mac con Apple silicon.",
+        "action": "Leer la práctica",
+        "lead": "Usé Docker Desktop y Docker Compose para ejecutar n8n en macOS. Esta guía distingue el estado del contenedor del estado de la aplicación.",
+        "notes": [
+          [
+            "Estado del contenedor",
+            "Desde la carpeta del proyecto de Compose, reviso si el servicio n8n está en ejecución. Aunque el contenedor esté activo, la aplicación puede seguir iniciándose.",
+            "docker compose ps"
+          ],
+          [
+            "Registros de inicio",
+            "Verifico que terminen las migraciones de la base de datos y reviso el puerto que indica n8n. Espero a que finalicen las migraciones antes de reiniciar el servicio.",
+            "docker compose logs -f n8n"
+          ],
+          [
+            "Prueba en el navegador",
+            "Con el puerto 5678 asignado a la Mac, abro el editor local. Si no carga, comparo el puerto publicado con el que aparece en los registros.",
+            "http://localhost:5678"
+          ]
+        ]
+      },
+      {
+        "icon": "code",
+        "type": "Desarrollo web",
+        "name": "Portafolio en GitHub Pages",
+        "desc": "Node.js convierte los datos del perfil en páginas estáticas. GitHub Actions automatiza la publicación.",
+        "action": "Ver repositorio",
+        "link": "repo"
+      }
+    ],
+    "skills": "Habilidades y experiencia",
+    "about": "De la atención al cliente a TI",
+    "bio": "En Princess Cruises atendí a pasajeros de distintos países. Aprendí a hacer preguntas claras, explicar el siguiente paso y dar seguimiento a cada solicitud. Así es como abordo también el soporte técnico.",
+    "past": "Antes de trabajar a bordo, coordiné una sucursal de un centro de diagnóstico e impartí clases de matemáticas. En ambos puestos aprendí a explicar información compleja con palabras sencillas.",
+    "areas": [
+      [
+        "Soporte y sistemas",
+        "macOS, Linux, máquinas virtuales, Docker Compose y diagnóstico mediante registros."
+      ],
+      [
+        "Seguridad y redes",
+        "Fundamentos de redes, conceptos de gestión de identidades y accesos, y análisis de inicios de sesión."
+      ],
+      [
+        "Web y automatización",
+        "HTML, CSS, JavaScript, GitHub Actions y flujos locales con n8n."
+      ]
+    ],
+    "focus": "Interés profesional",
+    "study": "Seguridad en la nube con AWS",
+    "education": "Formación académica y cursos",
+    "degrees": "Estudios",
+    "courses": "Constancias y formación en ciberseguridad",
+    "contact": "Contacto",
+    "msg": "¿Buscas personal para soporte de TI o un puesto de analista SOC junior? Escríbeme por LinkedIn. Podemos conversar en español o en inglés.",
+    "blog": "Leer mi blog",
+    "print": "Imprimir o guardar en PDF",
+    "back": "Volver al inicio"
+  }
 }

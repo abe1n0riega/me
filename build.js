@@ -1,55 +1,67 @@
-// Dependency-free static generator: data/profile.json + src/ -> dist/
-const fs = require('fs');
-const path = require('path');
-const crypto = require('crypto');
+// Generate two independent static pages. No client-side translation or remote assets.
+const fs = require('node:fs');
+const {createHash} = require('node:crypto');
+const p = require('./data/profile.json');
+const icon = require('./src/icons.js');
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const map = (list, render) => list.map(render).join('\n');
+const hash = name => createHash('sha256').update(fs.readFileSync('src/'+name)).digest('hex').slice(0,10);
+const links = Object.fromEntries(Object.entries(p.links).map(([key,url])=>{
+  if (url && !url.startsWith('https://')) throw Error('Expected https link: '+key);
+  return [key,esc(url)];
+}));
+const ids = ['about','projects','skills','education','contact'];
+const files = {en:'index.html', es:'es.html'};
+const template = fs.readFileSync('src/index.template.html','utf8');
 
-const root = __dirname;
-const out = path.join(root, 'dist');
-const p = JSON.parse(fs.readFileSync(path.join(root, 'data/profile.json'), 'utf8'));
+function project(item) {
+  let action;
+  if (item.link) {
+    action = `<a class="action" href="${links[item.link]}">${icon('gitIcon')}${esc(item.action)}</a>`;
+  } else {
+    const body = item.events ?
+      `<h4>${esc(item.question)}</h4>${map(item.events, ([time,desc,reason]) =>
+        `<details class="event" name="signins"><summary><time>${esc(time)}</time> ${esc(desc)}</summary><p>${esc(reason)}</p></details>`)}` :
+      map(item.notes, ([title,text,command]) =>
+        `<h4>${esc(title)}</h4><p>${esc(text)}</p><code>${esc(command)}</code>`);
+    action = `<details class="case"><summary class="action">${esc(item.action)}</summary>
+      <div class="content"><p>${esc(item.lead)}</p>${body}</div></details>`;
+  }
+  return `<article class="project">
+    <div class="category">${icon(item.icon)}${esc(item.type)}</div>
+    <h3>${esc(item.name)}</h3><p>${esc(item.desc)}</p>${action}</article>`;
+}
 
-const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const list = (arr, fn) => (arr || []).map(fn).join('\n');
-const hash = f => crypto.createHash('md5').update(fs.readFileSync(path.join(root, 'src', f))).digest('hex').slice(0, 8);
-const awardIcon = '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="5"/><path d="M9 13.5L7.5 21l4.5-2.5 4.5 2.5L15 13.5"/></svg>';
+function render(lang){
+  const t=p[lang], es=lang==='es';
+  const values = Object.fromEntries(Object.entries(t).filter(([,v])=>typeof v==='string').map(([k,v])=>[k,esc(v)]));
+  const fields = {
+    ...values,lang,language:values.lang,name:esc(p.name),year:new Date().getFullYear(),
+    css:hash('styles.css'),js:hash('main.js'),printcss:hash('print.css'),
+    site:esc(p.siteUrl),url:esc(p.siteUrl+(es?files.es:'')),github:links.github,linkedin:links.linkedin,blogURL:links.blog,
+    menuIcon:icon('menu'),...Object.fromEntries(['inIcon','gitIcon','globe','book','cap','medal','pin','folder','printer','cloud'].map(k=>[k,icon(k)])),
+    nav:map(t.nav,(label,i)=>`<a href="#${ids[i]}"${i===0?' aria-current="location"':''}>${esc(label)}</a>`),
+    switch:map(Object.keys(files),code=>code===lang?`<span aria-current="page">${code.toUpperCase()}</span>`:
+      `<a href="${files[code]}" hreflang="${code}" lang="${code}" aria-label="${code==='en'?'English':'Español'}">${code.toUpperCase()}</a>`),
+    projects:map(t.projects,project),
+    areas:map(t.areas,([heading,text],i)=>`<div>${icon(['screen','shield','code'][i])}<div><h3>${esc(heading)}</h3><p>${esc(text)}</p></div></div>`),
+    schools:map(p.education,e=>`<div class="record"><h4>${esc(es?e.es:e.title)}</h4><p>${esc(e.org)}</p><small>${esc(es?e.period.replaceAll('Jan','Ene').replace('Dec','Dic'):e.period)}</small></div>`),
+    training:map(p.certifications, c => {
+      const meta = es ? c.es : c.meta;
+      return `<div class="record"><h4 lang="en">${esc(c.title)}</h4><p>${esc(c.issuer)}</p>${meta ? `<small>${esc(meta)}</small>` : ''}</div>`;
+    })
+  };
+  return template.replace(/\{\{(\w+)\}\}/g,(_,key)=>{
+    if (!Object.hasOwn(fields,key)) throw Error('Unknown field: '+key);
+    return fields[key];
+  });
+}
 
-const l = p.links;
-const projects = (p.projects || []).length;
-
-const sections = {
-  CSS_V: hash('styles.css'), PRINT_V: hash('print.css'), JS_V: hash('main.js'),
-  NAME: esc(p.name), INITIALS: esc(p.initials), HANDLE: esc(p.handle), LANG: esc(p.lang),
-  TITLE: esc(p.title), TAGLINE: esc(p.tagline), LOCATION: esc(p.location),
-  LINKEDIN: esc(l.linkedin), BLOG: esc(l.blog), SITE_URL: esc(p.siteUrl),
-  YEAR: String(new Date().getFullYear()),
-  TERMINAL: list(p.terminal, ([k, v]) => `<div class="line"><span class="k">${esc(k)}</span><span class="v">${esc(v)}</span></div>`),
-  STATS: list(p.stats, s => `<div class="stat"><strong>${esc(s.value)}</strong><span>${esc(s.label)}</span></div>`),
-  ABOUT: list(p.about, t => `<p>${esc(t)}</p>`),
-  BRING: list(p.bring, b => `<li><h3>${esc(b.title)}</h3><p>${esc(b.desc)}</p></li>`),
-  SKILLS: list(p.skills, g => `<div class="card reveal"><h3>${esc(g.group)}</h3><ul class="chips">${list(g.items, i => `<li>${esc(i)}</li>`)}</ul></div>`),
-  EDUCATION: list(p.education, e => `<div class="card reveal"><p class="when">${esc(e.period)}</p><h3>${esc(e.title)}</h3><p>${esc(e.org)}</p></div>`),
-  CERTS: list(p.certifications, c => `<div class="cert reveal"><div class="ico">${awardIcon}</div><div><h3>${esc(c.title)}</h3>${c.issuer ? `<p>${esc(c.issuer)}</p>` : ''}${c.meta ? `<p class="meta">${esc(c.meta)}</p>` : ''}</div></div>`),
-  PROJECTS_NAV: projects ? '<a href="#projects">Projects</a>' : '',
-  PROJECTS_SECTION: projects ? `<section id="projects"><h2 class="title">Projects</h2><div class="grid">${list(p.projects, pr => `
-    <div class="card reveal"><h3>${pr.url ? `<a href="${esc(pr.url)}" rel="noopener">${esc(pr.name)}</a>` : esc(pr.name)}</h3><p>${esc(pr.desc)}</p>
-    <ul class="chips">${list(pr.tags, t => `<li>${esc(t)}</li>`)}</ul></div>`)}</div></section>` : '',
-  CONTACT_BUTTONS: [
-    l.email && `<a class="btn primary" href="mailto:${esc(l.email)}">${esc(l.email)}</a>`,
-    l.linkedin && `<a class="btn primary" href="${esc(l.linkedin)}" rel="noopener">Message me on LinkedIn</a>`,
-    l.github && `<a class="btn" href="${esc(l.github)}" rel="noopener">GitHub</a>`,
-    l.blog && `<a class="btn" href="${esc(l.blog)}" rel="noopener">Read my blog</a>`,
-  ].filter(Boolean).join('\n'),
-};
-
-let html = fs.readFileSync(path.join(root, 'src/index.template.html'), 'utf8');
-html = html.replace(/\{\{(\w+)\}\}/g, (_, k) => {
-  if (!(k in sections)) throw new Error(`Unknown placeholder: ${k}`);
-  return sections[k];
-});
-
-fs.rmSync(out, { recursive: true, force: true });
-fs.mkdirSync(out, { recursive: true });
-fs.writeFileSync(path.join(out, 'index.html'), html);
-fs.writeFileSync(path.join(out, '.nojekyll'), '');
-if (fs.existsSync(path.join(root, 'assets'))) fs.cpSync(path.join(root, 'assets'), path.join(out, 'assets'), { recursive: true });
-for (const f of ['styles.css', 'print.css', 'main.js']) fs.copyFileSync(path.join(root, 'src', f), path.join(out, f));
-console.log('Site generated in dist/');
+const pages = Object.keys(files).map(lang=>[files[lang],render(lang)]);
+fs.rmSync('dist',{recursive:true,force:true});
+fs.mkdirSync('dist');
+for (const [file,html] of pages) fs.writeFileSync('dist/'+file, html);
+fs.writeFileSync('dist/.nojekyll','');
+fs.cpSync('assets','dist/assets',{recursive:true});
+for (const f of ['styles.css','print.css','main.js']) fs.copyFileSync('src/'+f,'dist/'+f);
+console.log('Built English and Spanish pages in dist/');
