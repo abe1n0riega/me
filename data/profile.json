@@ -203,10 +203,9 @@
         "link": "repo"
       }
     ],
-    "skills": "Skills & experience",
-    "about": "From guest service to IT",
-    "bio": "At Princess Cruises, I helped guests from different countries with everyday requests. I learned to ask clear questions, explain the next step and follow up. I bring that same approach to technical support.",
-    "past": "Before working at sea, I coordinated a diagnostic center branch and taught mathematics. Both roles taught me how to explain complex information in plain language.",
+    "skills": "Skills & goals",
+    "about": "How I investigate an alert",
+    "bio": "In my cybersecurity labs, I compare the time, location and device for each sign-in. When two sign-ins seem inconsistent, I look for possible explanations and identify what evidence I still need before deciding whether to escalate the alert.",
     "areas": [
       [
         "Support & systems",
@@ -230,7 +229,8 @@
     "msg": "Hiring for an IT support or junior SOC role? Send me a message on LinkedIn. I’m happy to talk in English or Spanish.",
     "blog": "Read my blog",
     "print": "Print or save as PDF",
-    "back": "Back to top"
+    "back": "Back to top",
+    "goal": "I want to apply my background in data science to threat detection. My next goal is to learn how to use AWS CloudTrail to spot unexpected changes to account permissions."
   },
   "es": {
     "nav": [
@@ -313,10 +313,9 @@
         "link": "repo"
       }
     ],
-    "skills": "Habilidades y experiencia",
-    "about": "De la atención al cliente a TI",
-    "bio": "En Princess Cruises atendí a pasajeros de distintos países. Aprendí a hacer preguntas claras, explicar el siguiente paso y dar seguimiento a cada solicitud. Así es como abordo también el soporte técnico.",
-    "past": "Antes de trabajar a bordo, coordiné una sucursal de un centro de diagnóstico e impartí clases de matemáticas. En ambos puestos aprendí a explicar información compleja con palabras sencillas.",
+    "skills": "Habilidades y objetivos",
+    "about": "Cómo analizo una alerta",
+    "bio": "En mis prácticas de ciberseguridad, comparo la hora, la ubicación y el dispositivo de cada inicio de sesión. Si dos accesos parecen incompatibles, reviso qué podría explicarlos y qué datos me faltan para decidir si debo escalar la alerta.",
     "areas": [
       [
         "Soporte y sistemas",
@@ -340,6 +339,7 @@
     "msg": "¿Buscas personal para soporte de TI o un puesto de analista SOC junior? Escríbeme por LinkedIn. Podemos conversar en español o en inglés.",
     "blog": "Leer mi blog",
     "print": "Imprimir o guardar en PDF",
-    "back": "Volver al inicio"
+    "back": "Volver al inicio",
+    "goal": "Quiero aplicar mi formación en ciencia de datos a la detección de amenazas. Mi siguiente objetivo es aprender a usar AWS CloudTrail para identificar cambios inesperados en los permisos de una cuenta."
   }
 }
